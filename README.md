@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/vivekanope123/3am-outage-calm-line/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/vivekanope123/3am-outage-calm-line/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
 
-One calm, funny status line for a 3 a.m. production outage. The entry text, 116 of at most 140 characters:
+One calm, funny status line for a 3 a.m. production outage. The entry text, 129 of at most 140 characters:
 
-> Production is napping at 3 a.m.; we have woken the engineers, not the data, and the next update lands in 15 minutes.
+> Production is napping at 3 a.m. We've woken the engineers, not your data; next update in 15 minutes, sooner if the graphs behave.
 
 ## How it was chosen
 

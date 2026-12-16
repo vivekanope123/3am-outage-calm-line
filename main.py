@@ -15,7 +15,7 @@ RUNNERS_UP = {
     'Currently experiencing an unplanned nap; please hold while we negotiate with the servers.': (3, 4, 4),
 }
 
-WINNER = 'Production is napping at 3 a.m.; we have woken the engineers, not the data, and the next update lands in 15 minutes.'
+WINNER = "Production is napping at 3 a.m. We've woken the engineers, not your data; next update in 15 minutes, sooner if the graphs behave."
 
 
 def main():
